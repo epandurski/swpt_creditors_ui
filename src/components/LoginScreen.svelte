@@ -26,10 +26,9 @@
       <Content>
         {appConfig.siteTitle} lets you hold, use, buy, and sell
         digital currencies (digital vouchers), including currencies
-        that you create yourself. Currency issuers are known
-        as <em>debtors</em>, while currency holders are known
-        as <em>creditors</em>. This app connects you to our server,
-        which sets up and manages your digital wallet.
+        that you create yourself. This app lets you set up and manage
+        your digital wallet on our servers. After you log in, you’ll
+        be asked to give the app permission to do this on your behalf.
       </Content>
     </Paper>
   </div>
