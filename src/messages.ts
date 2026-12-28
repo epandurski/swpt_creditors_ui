@@ -49,19 +49,17 @@ export const PEG_DISPLAY_MISMATCH = (
   + "again, or decide to not approve it."
 )
 export const BUYING_IS_FORBIDDEN = (
-  "Automatic buying is not allowed "
-  + "for this account. This may be just a temporary condition, if the "
-  + "account has been created only recently, or you have not acknowledged "
-  + "the latest changes in the account."
+  "Automatic buying is not allowed for this account. "
+  + "This restriction may be temporary if the account was opened recently "
+  + "or you have not yet acknowledged the latest changes to the account."
 )
 export const ACCOUNT_DOES_NOT_EXIST = (
   "You do not have an account in the requested currency."
 )
 export const ACCOUNT_CAN_NOT_MAKE_PAYMENTS = (
-  "You do have an account "
-  + "in the requested currency, but making payments from this account is not "
-  + "allowed. This may be just a temporary condition, if the account has "
-  + "been created only recently."
+  "You have an account in the requested currency, "
+  + "but payments from this account are not allowed. "
+  + "This restriction may be temporary if the account was opened recently."
 )
 
 // This message will be shown when the user wants to view the details of a

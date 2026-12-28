@@ -129,10 +129,9 @@
       data.info.noteMaxBytes >= 150n
     )) {
       app.addAlert(new Alert(
-        'Requesting payments is not allowed '
-          + 'for this account. This may be just a temporary condition, if the '
-          + 'account has been created only recently, or you have not acknowledged '
-          + 'the latest changes in the account.',
+        'Requesting payments is not allowed for this account. '
+          + 'This restriction may be temporary if the account was opened recently '
+          + 'or you have not yet acknowledged the latest changes to the account.',
         { continue: showActions },
       ))
     } else {

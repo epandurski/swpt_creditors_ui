@@ -309,8 +309,8 @@
                   {/if}
                 </svelte:fragment>
                 <HelperText slot="helper" persistent>
-                  The payment must be completed before that moment
-                  (optional).
+                  If you set a deadline, the payment must be completed
+                  before it expires.
                 </HelperText>
               </Textfield>
             </Cell>
@@ -329,10 +329,9 @@
                   {noteBytes} / {noteBytesLimit} bytes
                 </div>
                 <HelperText slot="helper" persistent>
-                  This field can contain any information you want the
-                  payer to see before making the payment. Typically,
-                  it should describe the reason for the payment
-                  (optional).
+                  You can optionally enter the reason for the payment
+                  or any other information you want the payer to see
+                  before paying.
                 </HelperText>
               </Textfield>
             </Cell>
