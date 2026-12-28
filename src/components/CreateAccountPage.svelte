@@ -304,13 +304,13 @@
                     </ul>
                     {#if isCreateAccountAction}
                       <p class="warning">
-                        <strong>Note:</strong> You must check the box
-                        below to confirm that you are certain about
-                        the true identity of the issuer of this
-                        currency. The risks here are similar to those
-                        when a stranger introduces you to an
-                        unfamiliar foreign currency — you could be
-                        tricked by fraudsters!
+                        <strong>Note:</strong> Check the box below to
+                        confirm that you are certain who issued this
+                        currency. For example, you may have scanned
+                        the QR code on display at the issuer's
+                        business premises. Be careful — fraudsters
+                        could trick you into accepting a currency that
+                        appears to be issued by someone you trust.
                       </p>
                     {/if}
                   </svelte:fragment>
