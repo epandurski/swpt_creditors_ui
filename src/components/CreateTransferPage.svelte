@@ -88,19 +88,19 @@
     case 'Not sent':
       return 'An attempt has been made to transfer the amount, '
         + 'but it has been unsuccessful. '
-        + 'It is safe to retry the transfer, though.'
+        + 'It is safe to try again.'
     case 'Not confirmed':
       return 'An attempt has been made to transfer the amount, '
-        + 'but it is unknown whether the amount has been successfully transferred or not. '
-        + 'It is safe to retry the transfer, though.'
+        + 'but it is unclear whether the transfer was successful. '
+        + 'It is safe to try again.'
     case 'Initiated':
       return 'The payment has been initiated successfully.'
     case 'Failed':
       return INVALID_PAYMENT_REQUEST
     case 'Timed out':
       return 'An attempt has been made to transfer the amount, '
-        + 'but it is unknown whether the amount has been successfully transferred or not. '
-        + 'It is not safe to retry the transfer.'
+        + 'but it is unclear whether the transfer was successful. '
+        + 'Do not try again, as this could result in a duplicate payment.'
     }
   }
 

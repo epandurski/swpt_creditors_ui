@@ -92,7 +92,7 @@
         </IconButton>
 
         {#if $pageModel.goBack}
-          <IconButton class="material-icons" aria-label="Logout" on:click={goHome}>
+          <IconButton class="material-icons" aria-label="Actions" on:click={goHome}>
             home
           </IconButton>
         {:else}
