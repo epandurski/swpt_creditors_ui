@@ -1,5 +1,5 @@
 const appName = 'swpt-creditors-ui'
-const cacheName = `${appName}-v1.5.9`
+const cacheName = `${appName}-v1.5.10`
 const appFiles = [
   './',
   'index.html',

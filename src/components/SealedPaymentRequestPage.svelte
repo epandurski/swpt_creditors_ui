@@ -279,9 +279,17 @@
               {/if}
 
               <p class="important">
-                Show the QR code to the payer, or download and send a
-                file. Once the corresponding payment has been
-                received, you may discard this payment request.
+                {#if amount === 0n}
+                  Show the QR code to the payer or download it and
+                  send it as a file. Once you receive a payment, tap
+                  or click the received amount to switch between
+                  "Total received" and "Last received".
+                {:else}
+                  Show the QR code to the payer or download it and
+                  send it as a file. Once the corresponding payment
+                  has been received you may discard this payment
+                  request.
+                {/if}
               </p>
             </Content>
           </Paper>
