@@ -373,10 +373,10 @@
                         {/if}
                       </svelte:fragment>
                       <HelperText slot="helper" persistent>
-                        The available amount should not fall below
-                        this value. This limit applies only to
-                        automatic exchanges and will be enforced on a
-                        "best effort" basis.
+                        I want the available amount to stay at or
+                        above this value. This limit applies only to
+                        automatic exchanges and will be respected
+                        whenever possible.
                       </HelperText>
                     </Textfield>
                   </Cell>
@@ -401,11 +401,11 @@
                         {/if}
                       </svelte:fragment>
                       <HelperText slot="helper" persistent>
-                        The available amount should not exceed this
-                        value. This limit applies only to automatic
-                        exchanges and will be enforced on a "best
-                        effort" basis. The value must be greater than
-                        or equal to the "Minimum amount" value.
+                        I want the available amount to stay at or
+                        below this value. This limit applies only to
+                        automatic exchanges and will be respected
+                        whenever possible. The value must be greater
+                        than or equal to the "Minimum amount"” value.
                       </HelperText>
                     </Textfield>
                   </Cell>
