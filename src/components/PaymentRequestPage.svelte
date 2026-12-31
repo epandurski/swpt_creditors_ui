@@ -265,8 +265,9 @@
                   {/if}
                 </svelte:fragment>
                 <HelperText slot="helper" persistent>
-                  The amount to be paid. You may enter "0" here, to
-                  create a generic payment request.
+                  The amount to be paid. Enter "0" to create a generic
+                  payment request that allows multiple payments of any
+                  amount.
                 </HelperText>
               </Textfield>
             </Cell>
@@ -301,7 +302,7 @@
                 type="datetime-local"
                 bind:invalid={invalidDeadline}
                 bind:value={deadline}
-                label="Deadline"
+                label="Deadline (optional)"
                 >
                 <svelte:fragment slot="trailingIcon">
                   {#if invalidDeadline}
